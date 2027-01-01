@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./github-banner.png" width="100%" alt="Sanchit Garg — Full-Stack Software Engineer"/>
+</p>
+
 # Sanchit Garg
 
 ### Full-Stack Software Engineer | B.Tech Computer Science & Engineering
