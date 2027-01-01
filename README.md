@@ -1,21 +1,21 @@
 # 👋 Hey, I'm Sanchit Garg
 
-### 💻 Full-Stack Software Engineer in the Making
+### 💻 Aspiring Full-Stack Software Engineer
 
-**B.Tech Computer Science Student | Software Development | Problem Solving**
+**B.Tech Computer Science & Engineering | Software Development | Problem Solving**
 
-I am a Computer Science student passionate about building software, solving problems, and exploring modern technologies. I enjoy learning by building practical applications and continuously improving my engineering skills.
+I'm a Computer Science student passionate about building practical software, solving problems, and exploring modern technologies. My focus is on developing strong engineering fundamentals and turning ideas into useful real-world applications.
 
-- 🎓 B.Tech in Computer Science & Engineering
-- 💻 Focused on Full-Stack Development
-- 🧠 Practising Data Structures & Algorithms
-- 🌱 Exploring modern web technologies and backend engineering
-- 🎯 Working towards becoming a skilled software engineer
-- 🤝 Open to internships and collaboration opportunities
+- 🎓 B.Tech Computer Science & Engineering
+- 💻 Focused on Full-Stack Software Development
+- 🧠 Strengthening Data Structures & Algorithms
+- 🌱 Exploring modern frontend and backend technologies
+- 🚀 Interested in building practical, scalable applications
+- 🤝 Open to internships, collaborations and opportunities to learn
 
 ---
 
-## 🧰 Tech Stack & Tools
+## 🛠️ Tech Stack & Tools
 
 ### Programming Languages
 
@@ -32,27 +32,31 @@ I am a Computer Science student passionate about building software, solving prob
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 
 ### Currently Exploring
 
-React.js • Node.js • Express.js • SQL • REST APIs • Backend Development
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
 
 ---
 
 ## 🚀 Projects
 
-I'm currently working towards building practical full-stack applications.
+I'm currently preparing to build and deploy my first flagship full-stack application.
 
-My upcoming projects will focus on:
+My project development priorities:
 
-- Real-world problem solving
-- Full-stack application development
-- Database integration
-- Authentication and API development
-- Clean and maintainable code
+- Solving practical problems.
+- Building responsive user interfaces.
+- Developing backend APIs.
+- Integrating databases.
+- Implementing authentication.
+- Writing clean and maintainable code.
 
-*Featured projects will be added here as they are completed and deployed.*
+*Completed projects will be showcased here with source code, screenshots and live demos.*
 
 ---
 
@@ -67,12 +71,12 @@ My upcoming projects will focus on:
 
 ## 🎯 Current Goals
 
-- Strengthen my DSA and problem-solving skills.
-- Build and deploy full-stack applications.
-- Improve backend and database engineering.
+- Strengthen Data Structures & Algorithms.
+- Develop full-stack development skills.
+- Build and deploy real-world applications.
+- Improve database and backend engineering.
 - Learn software architecture and system design.
-- Contribute to open-source projects.
-- Prepare for software engineering opportunities.
+- Contribute to collaborative software projects.
 
 ---
 
@@ -80,7 +84,7 @@ My upcoming projects will focus on:
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sanchit-garg-64464028b/)
 
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanchitgarg0111@gmail.com)
+[![Gmail](https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sanchitgarg0111@gmail.com)
 
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SanchitGarg7)
 
